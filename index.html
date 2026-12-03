@@ -3,10 +3,48 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>House of Muse</title>
+        <link rel="preconnect" href="https://googleapis.com" />
+        <link rel="preconnect" href="https://gstatic.com" crossorigin />
+        <link href="https://googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=JetBrains+Mono:wght@300;400&family=Plus+Jakarta+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
         <link rel="stylesheet" href="styles.css">
+        <title>House of Muse</title>
     </head>
     <body>
-        
+        <nav>
+            <a href="#stageWrapper">HOUSE OF MUSE</a>
+            <a href="#initiative">See more</a>
+        </nav>
+    <!-- 4 second scroll hero -->
+    <div class="stage-wrapper" id="stageWrapper">
+        <div class="stage-pinned">
+            <div class="fire-core"></div>
+            <div class="fire-core secondary"></div>
+            <div class="reeded-glass"></div>
+            <div class="vignette"></div>
+            <!--Logo and Muse-->
+            <section class="beat beat-1" id="beat1">
+                <img src="assets/logo.png" alt="logo" class="logo" />
+                <h1 class="wordmark">Muse</h1>
+            </section>
+            <!--Statement-->
+            <section class="beat beat-2" id="beat2">
+                <p class="statement-text">
+                    Muse is a creative R&amp;D initiative driven by fascination with the intersection between artistic practice, programming, and human presence. Crafting interactive experiences designed to nurture wellbeing, Muse blends real-time engineering with visual storytelling to encourage social connection. Every visitor is welcome to find their own spark inside and experience their own story to be shared.
+                </p>
+            </section>
+            <!--Slogan + Explore arrow-->
+            <section class="beat beat-3" id="beat3">
+                <h2 class="slogan-boom">Find your <span>Muse</span></h2>
+                <a href="projects.html" class="explore-cta">
+                    <span>See more</span>
+                    <span class="arrow">&rarr;</span>
+                </a>
+            </section>
+        </div>
+    </div>
+
     </body>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="scripts.js"></script>
 </html>
